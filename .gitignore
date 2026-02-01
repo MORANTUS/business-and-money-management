@@ -1,0 +1,16 @@
+# build
+dist/
+build/
+
+# secrets
+token.json
+*.log
+
+# python
+__pycache__/
+*.pyc
+
+# executables
+*.exe
+*.pkg
+*.msi
